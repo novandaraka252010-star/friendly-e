@@ -1,2 +1,0 @@
-# friendly-e
-iyaiya
